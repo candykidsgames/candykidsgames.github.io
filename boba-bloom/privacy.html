@@ -32,7 +32,7 @@
     <a class="brand" href="../index.html" aria-label="Candy Kids Games home"><img src="../assets/branding/logo-horizontal.svg" alt="Candy Kids Games" width="240" height="46"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="visually-hidden">Menu</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
     <nav class="nav" id="site-nav" aria-label="Main">
-      <a href="../games.html">Games</a>
+      <a href="../index.html#games">Games</a>
       <a href="../parents.html">Parents</a>
       <a href="../privacy.html" aria-current="page">Privacy</a>
       <a href="../contact.html">Contact</a>
@@ -52,7 +52,7 @@
 
 <h2 id="about">1. About this policy</h2>
 <p>This policy explains how the mobile game <strong>Boba Bloom</strong> (“the app”), published by <strong>Candy Kids Games</strong> (“we”, “us”), handles information. It applies to the Android version of the app. Boba Bloom is made for children and families.</p>
-<p>Questions about this policy or about your child’s information can be sent to <a href="mailto:zeyzey1701@gmail.com">zeyzey1701@gmail.com</a>.</p>
+<p>Candy Kids Games is the publishing name of an individual developer based in Türkiye, who is responsible for these apps and this website as the data controller. Questions about this policy or about your child’s information can be sent to <a href="mailto:zeyzey1701@gmail.com">zeyzey1701@gmail.com</a>.</p>
 
 <h2 id="summary">2. Summary for parents</h2>
 <ul>
@@ -71,7 +71,7 @@
   <tbody>
     <tr><td>Your saved drinks and favourite recipes, the drink you are making, unlocked bonus items, simple play counters (for example how many drinks were made) and the date the game was first opened</td><td>To keep your child’s creations and progress</td></tr>
     <tr><td>Settings: sound, volume, vibration, phone tilt and tilt-to-sip, language</td><td>To remember preferences</td></tr>
-    <tr><td>A Remove All Ads record: whether the purchase is owned, a scrambled (hashed) form of the purchase token, the Google Play order number and the time it was last checked, plus a random value created on the device to protect the record against tampering</td><td>To keep ads switched off after a purchase, even when offline</td></tr>
+    <tr><td>A Remove All Ads record: whether the purchase is owned, a scrambled (hashed) form of the purchase token, the Google Play order number and the time it was last checked, plus a random value created on the device. The record is protected only by a simple checksum against accidental or casual changes; it is not encrypted and not cryptographically signed. Google Play remains the authority: the app re-checks the purchase with Google Play when it can</td><td>To keep ads switched off after a purchase, even when offline</td></tr>
   </tbody>
 </table></div>
 <p>The app reads the device language to choose the initial game language. Automatic Android cloud backup is switched off for the app.</p>
@@ -85,7 +85,7 @@
 <div class="table-scroll"><table>
   <thead><tr><th>Service</th><th>Purpose</th><th>Information processed by the service</th></tr></thead>
   <tbody>
-    <tr><td>Google AdMob (Google Mobile Ads SDK) and Google’s consent tool (User Messaging Platform)</td><td>Requesting and showing ads; measuring that ads were shown; preventing fraud; checking whether consent is needed</td><td>According to Google’s disclosure, this can include the device’s IP address (which can indicate an approximate location), device and app information, interactions with ads, diagnostic information and app-scoped or other device identifiers. The advertising ID is not available to the app: we removed that permission.</td></tr>
+    <tr><td>Google AdMob (Google Mobile Ads SDK) and Google’s consent tool (User Messaging Platform)</td><td>Requesting and showing ads; measuring that ads were shown; preventing fraud; checking whether consent is needed</td><td>When ads are switched on, and possibly to a limited extent whenever the SDK is present (not independently verified): according to Google’s disclosure, this can include the device’s IP address (which can indicate an approximate location), device and app information, interactions with ads, diagnostic information and app-scoped or other device identifiers. The advertising ID is not available to the app: we removed that permission.</td></tr>
     <tr><td>Google Play Billing</td><td>Selling and restoring the optional Remove All Ads purchase</td><td>Google Play processes the purchase, the Google account and the payment. We do not receive payment card details.</td></tr>
   </tbody>
 </table></div>
@@ -94,13 +94,13 @@
 
 <h2 id="ads">6. Advertising</h2>
 <ul>
-  <li>Ad requests from the app are tagged for <strong>child-directed treatment</strong>, limited to the <strong>“General” (G)</strong> content rating and set to <strong>non-personalised</strong> ads. Under Google’s rules for these settings, ads are not based on interests or past behaviour and no remarketing is used.</li>
-  <li>When Google’s consent tool checks whether consent is required (for example in the European Economic Area or the United Kingdom), that check is marked as coming from a user under the age of consent. If Google shows a consent message, it should be completed by a parent.</li>
+  <li><strong>Current status:</strong> ads are switched on one format at a time, only after we have checked on a real device with test ads that the format meets Google Play’s Families rules (for example that it can be closed within five seconds). In a version where no ad format is switched on, the app’s code does not start the Google Mobile Ads SDK or its consent tool. The SDK is still included in the app, and we have not independently verified that it sends nothing on its own, so section 5 describes what it may process.</li>
+  <li><strong>When ads are switched on,</strong> every ad request uses Google’s <strong>child age treatment</strong> (“CHILD”) and the <strong>child-directed</strong> tag, is limited to the <strong>“General” (G)</strong> content rating and asks for <strong>non-personalised</strong> ads. Under Google’s rules for these settings, ads are not based on interests or past behaviour and no remarketing is used. If the app cannot confirm the child age treatment, it does not request ads.</li>
+  <li>Before any ad is requested, Google’s consent tool (User Messaging Platform) checks whether consent is required where you live (for example in the European Economic Area, the United Kingdom or Switzerland). That check is marked as coming from a user under the age of consent. If consent is required and not given, the app does not request ads. If Google shows a consent message, it should be completed by a parent.</li>
   <li>Only two ad types are used: <strong>full-screen ads</strong> between activities and <strong>optional rewarded videos</strong>. There are no banner ads and no ads when the app opens.</li>
   <li>Ads are limited: no full-screen ad in the first two minutes of a session, at least three minutes between full-screen ads, at most four per session and at most three ads in any ten minutes. Ads are not shown while a child is touching the screen or during a purchase.</li>
   <li>Rewarded videos are optional and can only be started after the parental gate. A rewarded video unlocks a bonus item; every bonus item can also be unlocked by playing.</li>
-  <li>A release build only switches an ad format on after we have confirmed on a real device that it can be closed within five seconds. If ads are not enabled in the version you have installed, no ad requests are made.</li>
-  <li>After <strong>Remove All Ads</strong> is purchased, the app stops requesting ads.</li>
+    <li>After <strong>Remove All Ads</strong> is purchased, the app stops requesting ads.</li>
 </ul>
 <p>Google’s guidance for family apps: <a href="https://support.google.com/admob/answer/6223431" rel="noopener">AdMob — tag an app for child-directed treatment</a>.</p>
 
@@ -147,19 +147,10 @@
         <p>Little games for big smiles — made with care for kids and the grown-ups who look after them.</p>
       </div>
       <div>
-        <h2>Our games</h2>
-        <ul>
-          <li><a href="../squishy-friends/index.html">Squishy Friends</a></li>
-          <li><a href="../boba-bloom/index.html">Boba Bloom</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>Information</h2>
         <ul>
           <li><a href="../parents.html">Parent information</a></li>
           <li><a href="../privacy.html">Privacy overview</a></li>
-          <li><a href="../squishy-friends/privacy.html">Squishy Friends privacy</a></li>
-          <li><a href="../boba-bloom/privacy.html">Boba Bloom privacy</a></li>
         </ul>
       </div>
       <div>

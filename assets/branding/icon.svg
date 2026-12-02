@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Candy Kids Games"><title>Candy Kids Games</title><rect width="512" height="512" rx="112" fill="#883DF2"/><circle cx="256" cy="256" r="196" fill="#9B5BF5"/><g transform="translate(36 36) scale(2.2)">
-  <path d="M48,100 L6,62 Q16,100 6,138 Z" fill="#FFD166" stroke="#39204D" stroke-width="7" stroke-linejoin="round"/><path d="M36,100 L18,100" stroke="#16C9CF" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M152,100 L194,62 Q184,100 194,138 Z" fill="#FFD166" stroke="#39204D" stroke-width="7" stroke-linejoin="round"/><path d="M164,100 L182,100" stroke="#16C9CF" stroke-width="7" stroke-linecap="round" fill="none"/>
-  <circle cx="100" cy="100" r="56" fill="#FF4FA3" stroke="#39204D" stroke-width="7"/>
-  <path d="M64,86 A40,40 0 0 1 96,58" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="9" stroke-linecap="round" fill="none"/>
-  <ellipse cx="82" cy="98" rx="7" ry="9.5" fill="#39204D"/>
-  <ellipse cx="118" cy="98" rx="7" ry="9.5" fill="#39204D"/>
-  <circle cx="84.5" cy="94" r="2.8" fill="#fff"/><circle cx="120.5" cy="94" r="2.8" fill="#fff"/>
-  <ellipse cx="70" cy="114" rx="8" ry="5" fill="#FFB0D5"/><ellipse cx="130" cy="114" rx="8" ry="5" fill="#FFB0D5"/>
-  <path d="M88,116 Q100,128 112,116" stroke="#39204D" stroke-width="6" stroke-linecap="round" fill="none"/></g></svg>
