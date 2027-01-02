@@ -185,3 +185,4 @@ p { margin: 0 0 1em; }
   .btn:hover { transform: none; }
 }
 @media print { .site-header, .site-footer, .skip { display: none; } body { background: #fff; } }
+.prose a{overflow-wrap:anywhere}
